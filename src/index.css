@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/* Базовые стили для фоторамки */
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #000;
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* Предотвращение pull-to-refresh на iOS */
+body {
+  overscroll-behavior: none;
+  position: fixed;
+  width: 100%;
+  height: 100%;
+}
+
+/* Убираем tap highlight на iOS */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
